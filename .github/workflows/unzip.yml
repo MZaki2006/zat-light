@@ -20,8 +20,11 @@ jobs:
           if [ -f zat-light.zip ]; then
             unzip -o zat-light.zip
             rm -f zat-light.zip
-          else
-            echo "zat-light.zip not found"
+          fi
+          if [ -d zat-light ] && [ -f zat-light/index.html ]; then
+            shopt -s dotglob
+            mv zat-light/* .
+            rmdir zat-light
           fi
 
       - name: Commit extracted files
