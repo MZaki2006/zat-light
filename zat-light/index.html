@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ذات ZAT — كاڤرات جلد للابتوب والنوت بوك والمحافظ</title>
+<meta name="description" content="ذات ZAT — كاڤرات جلد فاخرة للابتوب والنوت بوك والمحافظ. Dear self — حاجة معمولة ليك إنت بس.">
+<!--
+  ============================================================
+  ZAT — ذات | الفكرة 2: Warm Boutique (الدافي الفاتح)
+  افتحي هذا الملف بدوسة مزدوجة: index.html — يعمل بدون إنترنت
+  وبدون أي برامج أو سيرفر.
+
+  رقم الواتساب للطلبات — يُملأ هنا فقط:
+  ضع رقم صاحب البراند بالصيغة الدولية بدون + وبدون مسافات، مثال: 2010XXXXXXX
+  ============================================================
+-->
+<style>
+:root{
+  --cream:#F7F1E8; --cream-2:#FBF8F2; --beige:#C9A98A; --beige-light:#E8DCC8;
+  --burgundy:#3B0110; --brown:#7A3B2E; --gold:#C9A96A; --gold-dark:#A8874F;
+  --ink:#2B1B14; --muted:#7A6A5E; --white:#FFFFFF; --line:#E5D9C8;
+  --serif: Georgia, 'Palatino Linotype', 'Book Antiqua', 'Times New Roman', serif;
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Tahoma, Arial, sans-serif;
+  --shadow: 0 10px 30px rgba(59,1,16,.10);
+  --radius: 18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.75;overflow-x:hidden;direction:rtl}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.en{font-family:var(--serif);letter-spacing:.02em}
+.script{font-family:var(--serif);font-style:italic;color:var(--gold-dark)}
+.container{max-width:1140px;margin:0 auto;padding:0 20px}
+section{padding:84px 0}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.14em;color:var(--brown);text-transform:uppercase}
+.eyebrow.en{letter-spacing:.22em}
+h1,h2,h3{font-family:var(--serif);line-height:1.3;color:var(--burgundy)}
+h2{font-size:clamp(28px,4vw,42px);margin:10px 0 12px}
+.lead{color:var(--muted);font-size:17px;max-width:640px}
+.center{text-align:center}
+.center .lead{margin:0 auto}
+.divider{width:64px;height:3px;background:var(--gold);border-radius:3px;margin:18px 0}
+.center .divider{margin:18px auto}
+
+/* ---------- Nav ---------- */
+header{position:fixed;top:0;right:0;left:0;z-index:100;background:rgba(247,241,232,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);transition:box-shadow .25s}
+header.scrolled{box-shadow:0 6px 24px rgba(59,1,16,.10)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:74px;max-width:1180px;margin:0 auto;padding:0 20px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:48px;height:48px;object-fit:cover;border-radius:10px;border:1px solid var(--line)}
+.brand b{font-family:var(--serif);font-size:24px;color:var(--burgundy);line-height:1}
+.brand small{display:block;font-family:var(--serif);letter-spacing:.42em;font-size:10px;color:var(--brown)}
+.nav-links{display:flex;align-items:center;gap:26px;font-size:15px;font-weight:600}
+.nav-links a{color:#4A3A30;padding:6px 2px;border-bottom:2px solid transparent}
+.nav-links a:hover{color:var(--burgundy);border-bottom-color:var(--gold)}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.cart-btn{position:relative;background:var(--burgundy);color:#fff;border:0;border-radius:30px;padding:10px 18px;font-weight:700;font-size:14px}
+.cart-btn span.count{position:absolute;top:-7px;left:-7px;background:var(--gold);color:var(--burgundy);min-width:22px;height:22px;border-radius:11px;font-size:12px;display:flex;align-items:center;justify-content:center;padding:0 5px;border:2px solid var(--cream)}
+.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;font-size:20px;color:var(--burgundy)}
+
+/* ---------- Hero ---------- */
+.hero{min-height:100vh;padding:130px 0 70px;display:flex;align-items:center;background:linear-gradient(180deg,var(--cream) 0%,#F3E9DA 100%)}
+.hero-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center;max-width:1180px;margin:0 auto;padding:0 20px}
+.hero h1{font-size:clamp(38px,5.4vw,62px);margin:12px 0 8px}
+.hero h1 .script{font-size:.92em}
+.hero .lead{font-size:18px}
+.hero-img{position:relative}
+.hero-img .main{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-img .badge-card{position:absolute;bottom:-18px;right:-14px;background:var(--white);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:14px 18px;display:flex;gap:12px;align-items:center;max-width:290px}
+.hero-img .badge-card img{width:58px;height:58px;border-radius:12px;object-fit:cover}
+.hero-img .badge-card b{display:block;font-size:15px;color:var(--burgundy)}
+.hero-img .badge-card span{font-size:13px;color:var(--muted)}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;border:0;border-radius:30px;padding:14px 26px;font-weight:700;font-size:16px}
+.btn-dark{background:var(--burgundy);color:#fff}
+.btn-dark:hover{background:#560418}
+.btn-ghost{background:transparent;color:var(--burgundy);border:1.5px solid var(--burgundy)}
+.btn-ghost:hover{background:var(--burgundy);color:#fff}
+.btn-gold{background:var(--gold);color:var(--burgundy)}
+.hero-note{margin-top:18px;font-size:14px;color:var(--muted)}
+.hero-note b{color:var(--brown)}
+
+/* ---------- Features ---------- */
+.features{padding:34px 0 10px}
+.features-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.feature{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;display:flex;gap:16px;align-items:flex-start}
+.feature .ic{flex:0 0 52px;width:52px;height:52px;border-radius:14px;background:var(--beige-light);display:flex;align-items:center;justify-content:center;font-size:24px}
+.feature b{display:block;font-family:var(--serif);font-size:19px;color:var(--burgundy)}
+.feature p{font-size:14.5px;color:var(--muted);margin-top:4px}
+.feature .en{font-size:12px;letter-spacing:.16em;color:var(--gold-dark);font-weight:700;text-transform:uppercase}
+
+/* ---------- Shop ---------- */
+.shop{background:var(--cream-2)}
+.filters{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:26px 0 30px}
+.filter{border:1.5px solid var(--beige);background:#fff;color:var(--brown);border-radius:30px;padding:9px 20px;font-weight:700;font-size:14.5px}
+.filter.active,.filter:hover{background:var(--burgundy);border-color:var(--burgundy);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;height:100%;transition:transform .25s, box-shadow .25s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card .ph{position:relative;aspect-ratio:4/3;overflow:hidden;background:#EFE6D8}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .ph img{transform:scale(1.05)}
+.tag{position:absolute;top:12px;right:12px;background:rgba(59,1,16,.88);color:#fff;font-size:11.5px;font-weight:700;padding:4px 10px;border-radius:20px}
+.tag.extra{background:rgba(201,169,106,.94);color:var(--burgundy)}
+.card .tx{padding:16px 16px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card .cat{font-size:12px;letter-spacing:.14em;color:var(--gold-dark);font-weight:700;text-transform:uppercase}
+.card h3{font-size:19px;min-height:50px}
+.card p{font-size:14px;color:var(--muted);min-height:74px;max-height:74px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical}
+.price{font-weight:700;color:var(--burgundy);font-size:15px}
+.card .row{display:flex;gap:8px;margin-top:auto;padding-top:10px}
+.btn-sm{flex:1;border-radius:24px;padding:10px 8px;font-size:14px;font-weight:700;border:1.5px solid var(--burgundy);background:#fff;color:var(--burgundy)}
+.btn-sm.fill{background:var(--burgundy);color:#fff}
+.btn-sm:hover{opacity:.9}
+.empty{display:none;text-align:center;color:var(--muted);padding:40px 0;font-size:17px}
+</style>
+</head>
+<body>
+
+<!-- ================= Nav ================= -->
+<header id="top">
+  <nav class="nav">
+    <a class="brand" href="#home">
+      <img src="assets/logo.jpg" alt="شعار ذات ZAT">
+      <span><b>ذات</b><small>ZAT</small></span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="#home">الرئيسية</a>
+      <a href="#shop">المتجر</a>
+      <a href="#story">قصتنا</a>
+      <a href="#custom">التخصيص</a>
+      <a href="#lookbook">المعرض</a>
+      <a href="#contact">تواصل</a>
+    </div>
+    <div class="nav-actions">
+      <button class="cart-btn" type="button" onclick="openCart()">السلة 🛍<span class="count" id="cartCount">0</span></button>
+      <button class="menu-btn" type="button" aria-label="القائمة" onclick="toggleMenu()">☰</button>
+    </div>
+  </nav>
+</header>
+
+<!-- ================= Hero ================= -->
+<section class="hero" id="home">
+  <div class="hero-grid">
+    <div>
+      <span class="eyebrow">Leather Covers — كاڤرات جلد</span>
+      <h1>حاجة معمولة<br>ليك إنت بس.<br><span class="script">Dear self</span></h1>
+      <span class="typewriter" id="typeLine">جلد فاخر يعيش معاك.<span class="cursor"></span></span>
+      <p class="lead">ذات — كاڤرات جلد فاخرة للابتوب والنوت بوك والمحافظ. قطعة تحمي جهازك، وتكمل ستايلك، وتفضل معاك كل يوم.</p>
+      <div class="hero-cta">
+        <a class="btn btn-dark" href="#shop">تسوّقي المجموعة</a>
+        <a class="btn btn-ghost" href="#custom">خصّصي قطعتك ✦</a>
+      </div>
+      <p class="hero-note">جلد فاخر • صناعة يدوية • <b>تخصيص بالاسم</b> — والصور هنا من منتجاتنا الحقيقية.</p>
+    </div>
+    <div class="hero-img">
+      <img class="main" src="assets/hero-dear-self.jpg" alt="كاڤر لابتوب بني مكتوب عليه Dear self بالدهبي">
+      <div class="badge-card">
+        <img src="assets/laptop-brown-2.jpg" alt="كاڤر بني">
+        <div><b>الأكثر تميّزًا</b><span>كاڤر لابتوب بني — Dear self</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Features ================= -->
+<div class="features container">
+  <div class="features-grid">
+    <div class="feature"><div class="ic">✦</div><div><span class="en">Premium Leather</span><b>جلد فاخر</b><p>خامة جلد ناعمة ومتينة، تحمي جهازك وتحافظ على شكلها مع الاستخدام اليومي.</p></div></div>
+    <div class="feature"><div class="ic">✋</div><div><span class="en">Handmade</span><b>صناعة يدوية</b><p>كل قطعة بتتظبط بإيدينا وبتفاصيلها — دانتيل، سلاسل، وخياطة نضيفة.</p></div></div>
+    <div class="feature"><div class="ic">✎</div><div><span class="en">Personalised</span><b>تخصيص بالاسم</b><p>اكتبي اسمك أو جملتك، ونشوفها مع بعض قبل ما تطلبي. Dear self وأكتر.</p></div></div>
+  </div>
+</div>
+
+<!-- ================= Shop ================= -->
+<section class="shop" id="shop">
+  <div class="container">
+    <div class="center">
+      <span class="eyebrow en">Shop — The Collection</span>
+      <h2>المجموعة</h2>
+      <div class="divider"></div>
+      <p class="lead">اختاري القسم اللي يناسبك، واضغطي على أي منتج عشان تشوفي صوره وتفاصيله.</p>
+    </div>
+
+    <div class="filters" role="group" aria-label="فلترة المنتجات">
+      <button class="filter active" type="button" data-filter="all" onclick="filterProducts('all',this)">الكل</button>
+      <button class="filter" type="button" data-filter="laptop" onclick="filterProducts('laptop',this)">Laptop Covers</button>
+      <button class="filter" type="button" data-filter="notebook" onclick="filterProducts('notebook',this)">Notebook Covers</button>
+      <button class="filter" type="button" data-filter="wallet" onclick="filterProducts('wallet',this)">Wallets</button>
+    </div>
+
+    <div class="grid" id="productGrid">
+
+      <article class="card" data-cat="laptop">
+        <div class="ph"><img src="assets/laptop-black-1.jpg" alt="كاڤر لابتوب أسود منقوش"><span class="tag">الأكثر مبيعًا</span></div>
+        <div class="tx"><span class="cat">Laptop Cover</span><h3>كاڤر لابتوب — أسود منقوش</h3>
+        <p>جلد أسود بنقشة هادية وفخمة، شكله شيك مع أي لبس وأي مكان.</p>
+        <span class="price">السعر عند الطلب</span>
+        <div class="row"><button class="btn-sm" type="button" onclick="openProduct('black-embossed')">التفاصيل</button><button class="btn-sm fill" type="button" onclick="addToCart('black-embossed')">أضيفي للسلة</button></div></div>
+      </article>
+
+      <article class="card" data-cat="laptop">
+        <div class="ph"><img src="assets/laptop-brown-1.jpg" alt="كاڤر لابتوب بني Dear self"><span class="tag">Dear self</span></div>
+        <div class="tx"><span class="cat">Laptop Cover</span><h3>كاڤر لابتوب — بني <span class="en">Dear self</span></h3>
+        <p>القطعة اللي بتميّز ذات: جلد بني دافي، وكتابة دهبي تقول Dear self.</p>
+        <span class="price">السعر عند الطلب</span>
+        <div class="row"><button class="btn-sm" type="button" onclick="openProduct('brown-dear-self')">التفاصيل</button><button class="btn-sm fill" type="button" onclick="addToCart('brown-dear-self')">أضيفي للسلة</button></div></div>
+      </article>
+
+      <article class="card" data-cat="notebook">
+        <div class="ph"><img src="assets/notebook-beige-1.jpg" alt="كاڤر نوت بوك بيج بالدانتيل"></div>
+        <div class="tx"><span class="cat">Notebook Cover</span><h3>كاڤر نوت بوك — بيج دانتيل</h3>
+        <p>بيج هادي مع دانتيل وسلسلة رقيقة — للنوت بوك اللي بتحبيه.</p>
+        <span class="price">السعر عند الطلب</span>
+        <div class="row"><button class="btn-sm" type="button" onclick="openProduct('beige-lace')">التفاصيل</button><button class="btn-sm fill" type="button" onclick="addToCart('beige-lace')">أضيفي للسلة</button></div></div>
+      </article>
+
+      <article class="card" data-cat="notebook">
+        <div class="ph"><img src="assets/notebook-leopard-1.jpg" alt="كاڤر نوت بوك Leopard"><span class="tag">جديد</span></div>
+        <div class="tx"><span class="cat">Notebook Cover</span><h3>كاڤر نوت بوك — <span class="en">Leopard</span></h3>
+        <p>نقشة ليوبارد جريئة مع جلد بني وسلاسل — للي بتحب تبان.</p>
+        <span class="price">السعر عند الطلب</span>
+        <div class="row"><button class="btn-sm" type="button" onclick="openProduct('leopard')">التفاصيل</button><button class="btn-sm fill" type="button" onclick="addToCart('leopard')">أضيفي للسلة</button></div></div>
+      </article>
+
+      <article class="card" data-cat="laptop">
+        <div class="ph"><img src="assets/laptop-black-flat.jpg" alt="كاڤر لابتوب أسود مع كاميرا وقهوة"></div>
+        <div class="tx"><span class="cat">Laptop Cover</span><h3>كاڤر لابتوب — أسود كلاسيك</h3>
+        <p>أسود عملي وأنيق، معاكي في الشغل والجامعة والكافيه.</p>
+        <span class="price">السعر عند الطلب</span>
+        <div class="row"><button class="btn-sm" type="button" onclick="openProduct('black-classic')">التفاصيل</button><button class="btn-sm fill" type="button" onclick="addToCart('black-classic')">أضيفي للسلة</button></div></div>
+      </article>
+
+      <article class="card" data-cat="laptop">
+        <div class="ph"><img src="assets/laptop-brown-2.jpg" alt="كاڤر لابتوب بني على بنش خشبي"></div>
+        <div class="tx"><span class="cat">Laptop Cover</span><h3>كاڤر لابتوب — بني دافي</h3>
+        <p>لون بني دافي يليق على كل حاجة، وجلد شكله بيحلو مع الوقت.</p>
+        <span class="price">السعر عند الطلب</span>
+        <div class="row"><button class="btn-sm" type="button" onclick="openProduct('brown-warm')">التفاصيل</button><button class="btn-sm fill" type="button" onclick="addToCart('brown-warm')">أضيفي للسلة</button></div></div>
+      </article>
+
+      <article class="card" data-cat="wallet">
+        <div class="ph"><img src="assets/wallet-brown.jpg" alt="محفظة جلد بني"></div>
+        <div class="tx"><span class="cat">Wallet</span><h3>محفظة جلد — بني</h3>
+        <p>محفظة جلد بني عملية وأنيقة، تكمل طقمك مع الكاڤر.</p>
+        <span class="price">السعر عند الطلب</span>
+        <div class="row"><button class="btn-sm" type="button" onclick="openProduct('wallet-brown')">التفاصيل</button><button class="btn-sm fill" type="button" onclick="addToCart('wallet-brown')">أضيفي للسلة</button></div></div>
+      </article>
+
+      <article class="card" data-cat="notebook">
+        <div class="ph"><img src="assets/notebook-brown-extra.jpg" alt="كاڤر نوت بوك جلد بني"></div>
+        <div class="tx"><span class="cat">Notebook Cover</span><h3>كاڤر نوت بوك — جلد بني</h3>
+        <p>جلد بني كلاسيك بحزام وقفل، للنوت بوك والبلانر بتاعك.</p>
+        <span class="price">السعر عند الطلب</span>
+        <div class="row"><button class="btn-sm" type="button" onclick="openProduct('notebook-brown')">التفاصيل</button><button class="btn-sm fill" type="button" onclick="addToCart('notebook-brown')">أضيفي للسلة</button></div></div>
+      </article>
+
+    </div>
+    <p class="empty" id="emptyMsg">مفيش منتجات في القسم ده دلوقتي.</p>
+  </div>
+</section>
+
+<style>
+/* ---------- Story ---------- */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+.story-grid img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.story-grid .small{font-size:15px;color:var(--muted);margin-top:12px}
+.story-list{margin-top:20px;display:grid;gap:10px}
+.story-list div{display:flex;gap:10px;align-items:flex-start;font-weight:600;color:#4A3A30}
+.story-list span{color:var(--gold-dark);font-weight:700}
+/* ---------- Custom ---------- */
+.custom{background:var(--burgundy);color:#F3E9DA}
+.custom h2{color:#fff}
+.custom .lead{color:#E8D9C8}
+.custom-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;margin-top:10px}
+.custom label{display:block;font-weight:700;margin:18px 0 8px}
+.custom input{width:100%;padding:14px 16px;border-radius:12px;border:1.5px solid var(--beige);background:#fff;color:var(--ink);font-size:16px;font-family:inherit}
+.custom input:focus{outline:2px solid var(--gold)}
+.custom .hint{font-size:13.5px;color:#D9C3A8;margin-top:8px}
+.preview-card{background:linear-gradient(135deg,#5A2418,#7A3B2E);border:1px solid rgba(201,169,106,.5);border-radius:22px;padding:44px 28px;text-align:center;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.preview-card small{letter-spacing:.3em;font-size:11px;color:#E8D9C8;text-transform:uppercase}
+.preview-card .prev-text{font-family:var(--serif);font-style:italic;font-size:clamp(34px,5vw,52px);color:var(--gold);margin:14px 0 6px;line-height:1.2;word-break:break-word}
+.preview-card p{color:#F3E9DA;font-size:14.5px}
+/* ---------- Lookbook ---------- */
+.look-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.look-grid figure{border-radius:16px;overflow:hidden;position:relative;background:#EFE6D8}
+.look-grid img{width:100%;height:260px;object-fit:cover;transition:transform .5s}
+.look-grid figure:hover img{transform:scale(1.06)}
+.look-grid figcaption{position:absolute;bottom:0;right:0;left:0;background:linear-gradient(transparent,rgba(59,1,16,.78));color:#fff;padding:26px 14px 12px;font-size:14px;font-weight:600}
+/* ---------- Why ---------- */
+.why{background:var(--cream-2)}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px}
+.why-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px}
+.why-card .n{font-family:var(--serif);font-size:30px;color:var(--gold)}
+.why-card b{display:block;font-family:var(--serif);font-size:19px;color:var(--burgundy);margin:8px 0 6px}
+.why-card p{font-size:14.5px;color:var(--muted)}
+/* ---------- FAQ ---------- */
+.faq-wrap{max-width:780px;margin:30px auto 0}
+.faq{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:12px;overflow:hidden}
+.faq button{width:100%;background:none;border:0;padding:18px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:16.5px;font-weight:700;color:var(--burgundy);text-align:right}
+.faq button .plus{font-size:22px;color:var(--gold-dark);flex:0 0 auto}
+.faq .ans{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq .ans p{padding:0 20px 18px;color:var(--muted);font-size:15.5px}
+.faq.open .ans{max-height:220px}
+.faq.open .plus{transform:rotate(45deg)}
+/* ---------- Order / Contact ---------- */
+.order{background:var(--beige-light)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px;text-align:center}
+.step .num{width:48px;height:48px;border-radius:50%;background:var(--burgundy);color:#fff;font-family:var(--serif);font-size:22px;display:flex;align-items:center;justify-content:center;margin:0 auto 12px}
+.step b{display:block;font-family:var(--serif);font-size:19px;color:var(--burgundy)}
+.step p{font-size:14.5px;color:var(--muted);margin-top:6px}
+.order-cta{text-align:center;margin-top:30px}
+/* ---------- Footer ---------- */
+footer{background:var(--burgundy);color:#E8D9C8;padding:56px 0 26px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px}
+.foot-grid img{width:64px;height:64px;border-radius:12px;object-fit:cover;margin-bottom:12px}
+.foot-grid h3{color:#fff;font-size:22px}
+.foot-grid h4{color:#fff;font-family:var(--serif);margin-bottom:12px}
+.foot-grid a{display:block;padding:4px 0;color:#D9C3A8}
+.foot-grid a:hover{color:#fff}
+.foot-grid p{font-size:14.5px;color:#D9C3A8}
+.copy{border-top:1px solid rgba(255,255,255,.16);margin-top:36px;padding-top:20px;text-align:center;font-size:13.5px;color:#C9A98A}
+/* ---------- Modal / Cart / Toast ---------- */
+.overlay{position:fixed;inset:0;background:rgba(43,27,20,.55);z-index:200;display:none;align-items:center;justify-content:center;padding:18px}
+.overlay.open{display:flex}
+.modal{background:var(--cream-2);border-radius:20px;max-width:640px;width:100%;height:min(860px,92vh);max-height:92vh;display:flex;flex-direction:column;overflow-y:auto;position:relative}
+.modal-close{position:absolute;top:10px;left:14px;z-index:5;background:#fff;border:1px solid var(--line);border-radius:50%;width:40px;height:40px;font-size:18px;color:var(--burgundy)}
+.modal-grid{display:flex;flex-direction:column;flex:none;overflow:visible}
+.modal-grid .m-img{padding:56px 18px 0;flex:none;display:flex;flex-direction:column}
+.modal-grid .m-img > img{display:block;width:100%;flex:none;height:340px;object-fit:cover;border:1px solid #e8ddd0;border-radius:14px}
+#modalImg{transition:opacity .18s ease}
+.thumbs{display:flex;gap:10px;padding:12px;justify-content:center;flex:none}
+.thumbs img{width:48px;height:48px;flex:none;object-fit:cover;border-radius:8px;border:2px solid transparent;cursor:pointer}
+.thumbs img.active{border-color:var(--burgundy)}
+.modal-grid .m-tx{padding:14px 26px 24px;flex:none;border-top:1px solid #e8ddd0;direction:rtl;text-align:right}
+.modal-grid .m-tx h3{font-size:26px;margin:6px 0 10px}
+.modal-grid .m-tx p{color:var(--muted);font-size:15.5px}
+.modal-grid ul{margin:16px 0;padding-right:18px;padding-left:0;color:#4A3A30;font-size:15px;direction:rtl;text-align:right}
+.modal-grid ul li{margin-bottom:6px}
+.drawer{position:fixed;top:0;bottom:0;left:0;width:min(420px,92vw);background:#fff;z-index:210;box-shadow:-8px 0 30px rgba(0,0,0,.2);transform:translateX(-105%);visibility:hidden;pointer-events:none;transition:transform .3s ease,visibility .3s ease;display:flex;flex-direction:column}
+.drawer.open{transform:none;visibility:visible;pointer-events:auto}
+.drawer header{position:static;background:#fff;border-bottom:1px solid var(--line);padding:18px 20px;display:flex;justify-content:space-between;align-items:center}
+.drawer header b{font-family:var(--serif);font-size:20px;color:var(--burgundy)}
+.drawer .items{flex:1;overflow:auto;padding:16px 20px;display:grid;gap:12px;align-content:start}
+.cart-item{display:flex;gap:12px;border:1px solid var(--line);border-radius:14px;padding:10px;align-items:center}
+.cart-item img{width:64px;height:64px;object-fit:cover;border-radius:10px}
+.cart-item b{font-size:14.5px;display:block;color:var(--burgundy)}
+.cart-item span{font-size:13px;color:var(--muted)}
+.cart-item button{margin-right:auto;background:none;border:0;color:#B3261E;font-size:18px}
+.drawer .foot{border-top:1px solid var(--line);padding:18px 20px;display:grid;gap:10px}
+.drawer .foot .total{display:flex;justify-content:space-between;font-weight:700;color:var(--burgundy)}
+.toast{position:fixed;bottom:22px;right:50%;transform:translateX(50%) translateY(80px);background:var(--burgundy);color:#fff;padding:12px 22px;border-radius:30px;font-weight:700;z-index:300;opacity:0;transition:.3s;box-shadow:var(--shadow);white-space:nowrap}
+.toast.show{opacity:1;transform:translateX(50%) translateY(0)}
+@media(max-width:900px){
+  .hero-grid,.story-grid,.custom-grid,.modal-grid{grid-template-columns:1fr}
+  .modal-grid .m-img > img{height:300px}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .features-grid,.why-grid,.steps,.look-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr}
+  .nav-links{position:fixed;top:74px;right:0;left:0;background:var(--cream);flex-direction:column;gap:0;padding:10px 20px 18px;border-bottom:1px solid var(--line);display:none}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 4px;width:100%;border-bottom:1px solid var(--line)}
+  .menu-btn{display:block}
+  section{padding:64px 0}
+  .hero{padding-top:110px}
+  .hero-img .badge-card{right:0}
+}
+@media(max-width:560px){
+  .grid,.features-grid,.why-grid,.steps,.look-grid{grid-template-columns:1fr}
+  .hero-cta .btn{flex:1;text-align:center}
+}
+
+/* ===== لمسات تفاعلية ===== */
+@keyframes heroIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes blink{50%{opacity:0}}
+.js .hero-grid > div:first-child > *{animation:heroIn .7s ease both}
+.js .hero-grid > div:first-child > *:nth-child(1){animation-delay:.05s}
+.js .hero-grid > div:first-child > *:nth-child(2){animation-delay:.15s}
+.js .hero-grid > div:first-child > *:nth-child(3){animation-delay:.25s}
+.js .hero-grid > div:first-child > *:nth-child(4){animation-delay:.35s}
+.js .hero-grid > div:first-child > *:nth-child(5){animation-delay:.45s}
+.js .hero-grid > div:first-child > *:nth-child(6){animation-delay:.55s}
+.js .hero-img{animation:fadeIn .9s ease .3s both}
+.typewriter{display:block;min-height:1.75em;font-family:var(--serif);font-style:italic;font-size:clamp(20px,2.6vw,26px);color:var(--burgundy);margin:2px 0 4px}
+.typewriter .cursor{display:inline-block;width:2px;height:1.1em;background:var(--gold);vertical-align:-.15em;animation:blink 1s steps(1) infinite;margin-inline-start:2px}
+.js .reveal{opacity:0;transform:translateY(26px)}
+.js .reveal.in{animation:revealIn .7s ease forwards}
+@keyframes revealIn{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.card:hover .ph img{transform:scale(1.06)}
+header.scrolled{box-shadow:0 8px 26px rgba(59,1,16,.18)}
+@keyframes bump{0%{transform:scale(1)}40%{transform:scale(1.5)}100%{transform:scale(1)}}
+.count.bump{animation:bump .35s ease}
+#toTop{position:fixed;bottom:22px;left:22px;z-index:70;width:46px;height:46px;border-radius:50%;background:var(--burgundy);color:#fff;border:1px solid var(--gold);font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .3s,transform .3s;box-shadow:0 8px 22px rgba(59,1,16,.35)}
+#toTop.show{opacity:1;pointer-events:auto;transform:none}
+</style>
+
+<!-- ================= Story ================= -->
+<section id="story">
+  <div class="container story-grid">
+    <div>
+      <span class="eyebrow en">Our Story — قصتنا</span>
+      <h2>ذات بدأت من فكرة بسيطة</h2>
+      <div class="divider"></div>
+      <p class="lead">إن الحاجة اللي بتستخدميها كل يوم لازم تبقى حلوة، وتحمي حاجتك، وتحسّسك إنها معمولة ليكي.</p>
+      <p class="small">من هنا جت ذات: كاڤرات جلد للابتوب والنوت بوك، ومحافظ تكمل الطقم — بنفس الخامة، ونفس الاهتمام بالتفاصيل، ونفس الروح الهادية.</p>
+      <div class="story-list">
+        <div><span>✦</span> جلد مختار بعناية، ولون بني وأسود وبيج يليقوا على كل حاجة.</div>
+        <div><span>✦</span> تفاصيل صغيرة بتفرق: دانتيل، سلاسل، وخياطة نضيفة.</div>
+        <div><span>✦</span> تخصيص بالاسم — عشان القطعة تبقى بتاعتك إنت بس.</div>
+      </div>
+    </div>
+    <img src="assets/laptop-brown-3.jpg" alt="كاڤر لابتوب بني Dear self على ترابيزة خشبية">
+  </div>
+</section>
+
+<!-- ================= Custom ================= -->
+<section class="custom" id="custom">
+  <div class="container">
+    <div class="center">
+      <span class="eyebrow" style="color:var(--gold)">Personalise — التخصيص</span>
+      <h2>اكتبي اسمك… وشوفيه قبل ما تطلبي</h2>
+      <div class="divider"></div>
+      <p class="lead">دي أكتر حاجة بتميّز ذات. اكتبي الاسم أو الجملة اللي تحبيها، وهتظهر هنا بنفس ستايل الكتابة الدهبي.</p>
+    </div>
+    <div class="custom-grid">
+      <div>
+        <label for="customText">الاسم أو الجملة</label>
+        <input id="customText" type="text" value="Dear self" maxlength="30" placeholder="مثال: Dear self">
+        <p class="hint">مثال: اسمك، أو Dear self، أو جملة قصيرة بتحبيها — بحد أقصى 30 حرف.</p>
+        <label for="customProduct">على أنهي منتج؟</label>
+        <input id="customProduct" type="text" value="كاڤر لابتوب بني" maxlength="40">
+        <div style="margin-top:22px;display:flex;gap:10px;flex-wrap:wrap">
+          <button class="btn btn-gold" type="button" onclick="addCustomToCart()">أضيفي التخصيص للسلة</button>
+          <a class="btn" style="background:transparent;color:#fff;border:1.5px solid #fff" href="#shop">شوفي المنتجات</a>
+        </div>
+      </div>
+      <div class="preview-card">
+        <small>Live Preview — معاينة حيّة</small>
+        <div class="prev-text" id="customPreview">Dear self</div>
+        <p id="customPreviewSub">على: كاڤر لابتوب بني</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Lookbook ================= -->
+<section id="lookbook">
+  <div class="container">
+    <div class="center">
+      <span class="eyebrow en">Lookbook — المعرض</span>
+      <h2>ذات في يومك</h2>
+      <div class="divider"></div>
+      <p class="lead">صور حقيقية من منتجاتنا — في الشارع، على القهوة، وفي كل مشوار.</p>
+    </div>
+    <div class="look-grid" style="margin-top:32px">
+      <figure><img src="assets/laptop-black-2.jpg" alt="كاڤر أسود منقوش في إيد صاحبه"><figcaption>أسود منقوش — في مشوارك</figcaption></figure>
+      <figure><img src="assets/laptop-brown-1.jpg" alt="كاڤر بني Dear self"><figcaption>Dear self — بني دافي</figcaption></figure>
+      <figure><img src="assets/notebook-leopard-2.jpg" alt="كاڤر ليوبارد"><figcaption>Leopard — جرأة وأناقة</figcaption></figure>
+      <figure><img src="assets/notebook-beige-2.jpg" alt="كاڤر بيج دانتيل"><figcaption>بيج دانتيل — رقة وتفاصيل</figcaption></figure>
+      <figure><img src="assets/laptop-black-4.jpg" alt="كاڤر أسود منقوش"><figcaption>أسود منقوش — كلاسيك</figcaption></figure>
+      <figure><img src="assets/laptop-brown-3.jpg" alt="كاڤر بني على خشب"><figcaption>بني — على الترابيزة</figcaption></figure>
+      <figure><img src="assets/notebook-leopard-3.jpg" alt="كاڤر ليوبارد مع موبايل"><figcaption>Leopard — مع طقمك</figcaption></figure>
+      <figure><img src="assets/laptop-black-flat.jpg" alt="كاڤر أسود مع قهوة وكاميرا"><figcaption>أسود — مع قهوتك</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Why ================= -->
+<section class="why">
+  <div class="container">
+    <div class="center">
+      <span class="eyebrow en">Why ZAT — ليه ذات؟</span>
+      <h2>ليه تختاري ذات؟</h2>
+      <div class="divider"></div>
+      <p class="lead">مش آراء مختلقة — دي الأسباب اللي بنشتغل عليها في كل قطعة.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card"><div class="n">01</div><b>حماية بجد</b><p>الكاڤر بيحمي اللابتوب والنوت بوك من الخدش والصدمات الخفيفة في الشنطة والمشاوير.</p></div>
+      <div class="why-card"><div class="n">02</div><b>شكل يليق عليكي</b><p>ألوان هادية — بني وأسود وبيج — تليق على لبسك وشغلك وجامعتك.</p></div>
+      <div class="why-card"><div class="n">03</div><b>تفاصيل معمولة بحب</b><p>دانتيل وسلاسل وكتابة دهبي — تفاصيل صغيرة هي اللي بتخلي القطعة مختلفة.</p></div>
+      <div class="why-card"><div class="n">04</div><b>قطعتك إنت بس</b><p>بالتخصيص بالاسم، مفيش قطعة تانية زي بتاعتك بالظبط.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section id="faq">
+  <div class="container">
+    <div class="center">
+      <span class="eyebrow en">FAQ — أسئلة شائعة</span>
+      <h2>عندك سؤال؟</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="faq-wrap">
+      <div class="faq"><button type="button" onclick="toggleFaq(this)">إزاي أطلب؟ <span class="plus">+</span></button><div class="ans"><p>اختاري المنتج من المتجر، وضيفيه للسلة، وبعدين اضغطي «إتمام الطلب عبر واتساب» — هنأكد معاكي التفاصيل والمقاس قبل الطلب.</p></div></div>
+      <div class="faq"><button type="button" onclick="toggleFaq(this)">أقدر أخصّص الكاڤر باسمي؟ <span class="plus">+</span></button><div class="ans"><p>أيوه. من قسم التخصيص اكتبي الاسم أو الجملة، وشوفي المعاينة، وبعدين ضيفيها للسلة مع المنتج اللي اخترتيه.</p></div></div>
+      <div class="faq"><button type="button" onclick="toggleFaq(this)">الكاڤر يناسب مقاس اللابتوب بتاعي؟ <span class="plus">+</span></button><div class="ans"><p>الكاڤرات بتناسب أغلب المقاسات الشائعة. قبل ما تأكدي الطلب، ابعتيلنا موديل أو مقاس اللابتوب على واتساب ونتأكد معاكي.</p></div></div>
+      <div class="faq"><button type="button" onclick="toggleFaq(this)">إزاي أحافظ على الجلد؟ <span class="plus">+</span></button><div class="ans"><p>امسحيه بقماشة ناشفة ونضيفة، وبعّديه عن المية الكتير والشمس المباشرة لفترات طويلة — هيحافظ على لونه وشكله.</p></div></div>
+      <div class="faq"><button type="button" onclick="toggleFaq(this)">السعر والتوصيل؟ <span class="plus">+</span></button><div class="ans"><p>السعر عند الطلب حسب المنتج والتخصيص، والتوصيل بيتأكد معاكي على واتساب حسب مكانك — مفيش تفاصيل مختلقة هنا، كل حاجة بتتأكد معاكي قبل الدفع.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Order / Contact ================= -->
+<section class="order" id="contact">
+  <div class="container">
+    <div class="center">
+      <span class="eyebrow en">Order — اطلبي</span>
+      <h2>اطلبي في 3 خطوات</h2>
+      <div class="divider"></div>
+      <p class="lead">من غير حساب ولا تسجيل — اختاري، وضيفي للسلة، وكمّلي على واتساب.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><b>اختاري قطعتك</b><p>من المتجر، وشوفي صورها وتفاصيلها قبل ما تقرري.</p></div>
+      <div class="step"><div class="num">2</div><b>ضيفي للسلة</b><p>ولو عايزة تخصيص بالاسم، اكتبيه من قسم التخصيص.</p></div>
+      <div class="step"><div class="num">3</div><b>كمّلي على واتساب</b><p>اضغطي إتمام الطلب، وهنأكد معاكي المقاس والسعر والتوصيل.</p></div>
+    </div>
+    <div class="order-cta">
+      <button class="btn btn-dark" type="button" onclick="openCart()">شوفي السلة 🛍</button>
+      <p style="margin-top:14px;color:var(--muted);font-size:14.5px">رقم الواتساب بيضاف هنا من صاحب البراند — لو ضغطتي إتمام الطلب قبل إضافته، هيظهر تنبيه لطيف بدل رابط مكسور.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Footer ================= -->
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <img src="assets/logo.jpg" alt="شعار ذات ZAT">
+        <h3>ذات — ZAT</h3>
+        <p>كاڤرات جلد للابتوب والنوت بوك والمحافظ.<br><span class="en" style="font-style:italic">Dear self — حاجة معمولة ليك إنت بس.</span></p>
+      </div>
+      <div>
+        <h4>أقسام الموقع</h4>
+        <a href="#home">الرئيسية</a><a href="#shop">المتجر</a><a href="#story">قصتنا</a><a href="#custom">التخصيص</a><a href="#lookbook">المعرض</a><a href="#contact">تواصل</a>
+      </div>
+      <div>
+        <h4>الأقسام</h4>
+        <a href="#shop">Laptop Covers</a><a href="#shop">Notebook Covers</a><a href="#shop">Wallets</a><a href="#faq">أسئلة شائعة</a>
+      </div>
+    </div>
+    <p class="copy">© 2026 ذات ZAT — كل الصور من منتجات ذات الحقيقية.</p>
+  </div>
+</footer>
+
+<!-- ================= Product Modal ================= -->
+<div class="overlay" id="productOverlay" onclick="if(event.target===this)closeProduct()">
+  <div class="modal" role="dialog" aria-modal="true">
+    <button class="modal-close" type="button" onclick="closeProduct()" aria-label="إغلاق">✕</button>
+    <div class="modal-grid">
+      <div class="m-img">
+        <img id="modalImg" src="assets/laptop-black-1.jpg" alt="صورة المنتج">
+        <div class="thumbs" id="modalThumbs"></div>
+      </div>
+      <div class="m-tx">
+        <span class="cat" id="modalCat" style="font-size:12px;letter-spacing:.14em;color:var(--gold-dark);font-weight:700;text-transform:uppercase">Laptop Cover</span>
+        <h3 id="modalName">كاڤر لابتوب</h3>
+        <p id="modalDesc"></p>
+        <ul id="modalDetails"></ul>
+        <span class="price" style="font-size:17px">السعر عند الطلب</span>
+        <div style="display:flex;gap:10px;margin-top:18px;flex-wrap:wrap;direction:rtl">
+          <button class="btn btn-dark" type="button" id="modalAddBtn" style="flex:1">أضيفي للسلة</button>
+          <button class="btn btn-ghost" type="button" onclick="closeProduct()">كمّلي التصفح</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= Cart Drawer ================= -->
+<div class="overlay" id="cartOverlay" onclick="if(event.target===this)closeCart()" style="justify-content:flex-start;padding:0;background:rgba(43,27,20,.45)">
+  <aside class="drawer" id="cartDrawer" onclick="event.stopPropagation()">
+    <header><b>السلة 🛍</b><button type="button" onclick="closeCart()" style="background:none;border:0;font-size:20px;color:var(--burgundy)">✕</button></header>
+    <div class="items" id="cartItems"><p style="color:var(--muted)">السلة فاضية — اختاري منتج من المتجر.</p></div>
+    <div class="foot">
+      <div class="total"><span>الإجمالي</span><span>السعر عند الطلب</span></div>
+      <p id="whatsappNote" style="font-size:13.5px;color:var(--muted)">عند إتمام الطلب هنأكد معاكي السعر والتوصيل على واتساب.</p>
+      <button class="btn btn-dark" type="button" onclick="checkoutWhatsApp()" style="width:100%">إتمام الطلب عبر واتساب</button>
+      <button class="btn btn-ghost" type="button" onclick="closeCart()" style="width:100%">كمّلي التصفح</button>
+    </div>
+  </aside>
+</div>
+
+<div class="toast" id="toast">تمت الإضافة للسلة ✓</div>
+
+<script>
+/* ============================================================
+   إعدادات الطلب — عدّل هنا فقط:
+   WHATSAPP_NUMBER: رقم واتساب صاحب البراند بالصيغة الدولية
+   بدون + وبدون مسافات، مثال: "2010XXXXXXX"
+   اتركه "" لحد ما صاحب البراند يديك الرقم — الموقع مش هيعمل
+   رابط مكسور، هيعرض تنبيه لطيف بدل كده.
+   ============================================================ */
+const WHATSAPP_NUMBER = "";
+
+const PRODUCTS = {
+  "black-embossed": {name:"كاڤر لابتوب — أسود منقوش", cat:"Laptop Cover", img:"assets/laptop-black-1.jpg",
+    desc:"جلد أسود بنقشة هادية وفخمة، شكله شيك مع أي لبس وأي مكان — للشغل والجامعة والمشاوير.",
+    details:["جلد منقوش بملمس فاخر","حماية من الخدش في الشنطة","لون أسود عملي يليق على كل حاجة"],
+    images:["assets/laptop-black-1.jpg","assets/laptop-black-2.jpg","assets/laptop-black-3.jpg","assets/laptop-black-4.jpg"]},
+  "brown-dear-self": {name:"كاڤر لابتوب — بني Dear self", cat:"Laptop Cover", img:"assets/laptop-brown-1.jpg",
+    desc:"القطعة اللي بتميّز ذات: جلد بني دافي، وكتابة دهبي تقول Dear self — رسالة ليكي كل ما تفتحي جهازك.",
+    details:["جلد بني دافي","كتابة Dear self بالدهبي","أكتر قطعة مميزة في المجموعة"],
+    images:["assets/laptop-brown-1.jpg","assets/hero-dear-self.jpg","assets/laptop-brown-2.jpg","assets/laptop-brown-3.jpg"]},
+  "beige-lace": {name:"كاڤر نوت بوك — بيج دانتيل", cat:"Notebook Cover", img:"assets/notebook-beige-1.jpg",
+    desc:"بيج هادي مع دانتيل وسلسلة رقيقة — للنوت بوك اللي بتحبيه، ولليوميات والبلانر.",
+    details:["لون بيج هادي","دانتيل وسلسلة رقيقة","خياطة نضيفة وتفاصيل يدوية"],
+    images:["assets/notebook-beige-1.jpg","assets/notebook-beige-2.jpg"]},
+  "leopard": {name:"كاڤر نوت بوك — Leopard", cat:"Notebook Cover", img:"assets/notebook-leopard-1.jpg",
+    desc:"نقشة ليوبارد جريئة مع جلد بني وسلاسل — للي بتحب تبان، وقطعة مختلفة في المجموعة.",
+    details:["نقشة Leopard","جلد بني مع سلاسل","شكل جريء وأنيق في نفس الوقت"],
+    images:["assets/notebook-leopard-1.jpg","assets/notebook-leopard-2.jpg","assets/notebook-leopard-3.jpg"]},
+  "black-classic": {name:"كاڤر لابتوب — أسود كلاسيك", cat:"Laptop Cover", img:"assets/laptop-black-flat.jpg",
+    desc:"أسود عملي وأنيق، معاكي في الشغل والجامعة والكافيه — كلاسيك لا يبطل.",
+    details:["جلد أسود كلاسيك","عملي للاستخدام اليومي","يليق على كل ستايل"],
+    images:["assets/laptop-black-flat.jpg","assets/laptop-black-1.jpg","assets/laptop-black-3.jpg"]},
+  "brown-warm": {name:"كاڤر لابتوب — بني دافي", cat:"Laptop Cover", img:"assets/laptop-brown-2.jpg",
+    desc:"لون بني دافي يليق على كل حاجة، وجلد شكله بيحلو مع الوقت والاستخدام.",
+    details:["جلد بني دافي","لون يليق على كل حاجة","ملمس ناعم ومتين"],
+    images:["assets/laptop-brown-2.jpg","assets/laptop-brown-3.jpg","assets/hero-dear-self.jpg"]},
+  "wallet-brown": {name:"محفظة جلد — بني", cat:"Wallet", img:"assets/wallet-brown.jpg",
+    desc:"محفظة جلد بني عملية وأنيقة، تكمل طقمك مع الكاڤر. الصورة هنا توضيحية واقعية وتتبدل بصورة المنتج الحقيقية.",
+    details:["جلد بني","عملية وأنيقة","تكمل طقم الكاڤر"],
+    images:["assets/wallet-brown.jpg"]},
+  "notebook-brown": {name:"كاڤر نوت بوك — جلد بني", cat:"Notebook Cover", img:"assets/notebook-brown-extra.jpg",
+    desc:"جلد بني كلاسيك بحزام وقفل، للنوت بوك والبلانر بتاعك. الصورة هنا توضيحية واقعية وتتبدل بصورة المنتج الحقيقية.",
+    details:["جلد بني كلاسيك","حزام وقفل","مثالي للنوت بوك والبلانر"],
+    images:["assets/notebook-brown-extra.jpg"]}
+};
+
+let cart = [];
+let currentProduct = null;
+
+function showToast(msg){
+  const t = document.getElementById('toast');
+  t.textContent = msg; t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'), 2200);
+}
+function toggleMenu(){ document.getElementById('navLinks').classList.toggle('open'); }
+document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navLinks').classList.remove('open')));
+window.addEventListener('scroll',()=>document.querySelector('header').classList.toggle('scrolled', window.scrollY>10));
+
+function filterProducts(cat, btn){
+  document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));
+  if(btn) btn.classList.add('active');
+  let shown = 0;
+  let i = 0;
+  document.querySelectorAll('#productGrid .card').forEach(c=>{
+    const ok = cat==='all' || c.dataset.cat===cat;
+    c.style.display = ok ? '' : 'none';
+    if(ok){
+      shown++;
+      c.classList.remove('in');
+      c.style.animationDelay = ((i++ % 3) * 90) + 'ms';
+      requestAnimationFrame(function(){ requestAnimationFrame(function(){ c.classList.add('in'); }); });
+    }
+  });
+  document.getElementById('emptyMsg').style.display = shown ? 'none' : 'block';
+}
+
+function openProduct(id){
+  const p = PRODUCTS[id]; if(!p) return;
+  currentProduct = id;
+  document.getElementById('modalImg').src = p.img;
+  currentModalSrc = p.img;
+  document.getElementById('modalImg').alt = p.name;
+  document.getElementById('modalCat').textContent = p.cat;
+  document.getElementById('modalName').textContent = p.name;
+  document.getElementById('modalDesc').textContent = p.desc;
+  document.getElementById('modalDetails').innerHTML = p.details.map(d=>'<li>'+d+'</li>').join('');
+  const th = document.getElementById('modalThumbs');
+  th.innerHTML = p.images.map((src,i)=>'<img src="'+src+'" alt="صورة '+(i+1)+'" class="'+(i===0?'active':'')+'" onclick="setModalImg(this,\''+src+'\')" onmouseenter="setModalImg(this,\''+src+'\')">').join('');
+  document.getElementById('modalAddBtn').onclick = ()=>{ addToCart(id); closeProduct(); };
+  document.getElementById('productOverlay').classList.add('open');
+  document.body.style.overflow = 'hidden';
+  stopModalAutoplay();
+  modalTimer = setInterval(function(){
+    var pp = PRODUCTS[currentProduct]; if(!pp || !pp.images.length) return;
+    var i = (pp.images.indexOf(currentModalSrc) + 1) % pp.images.length;
+    setModalImg(null, pp.images[i]);
+  }, 3500);
+}
+var currentModalSrc = "";
+var modalTimer = null;
+function stopModalAutoplay(){ if(modalTimer){ clearInterval(modalTimer); modalTimer = null; } }
+function setModalImg(el, src){
+  document.querySelectorAll('#modalThumbs img').forEach(function(i){ i.classList.toggle('active', el ? i===el : i.getAttribute('src')===src); });
+  if(src === currentModalSrc) return;
+  currentModalSrc = src;
+  var m = document.getElementById('modalImg');
+  m.style.opacity = 0;
+  setTimeout(function(){ m.src = src; m.style.opacity = 1; }, 160);
+}
+function closeProduct(){
+  stopModalAutoplay();
+  document.getElementById('productOverlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+function addToCart(id){
+  const p = PRODUCTS[id]; if(!p) return;
+  cart.push({id:id, name:p.name, img:p.img});
+  renderCart();
+  var cc = document.getElementById('cartCount');
+  if(cc){ cc.classList.remove('bump'); void cc.offsetWidth; cc.classList.add('bump'); }
+  showToast('تمت الإضافة للسلة ✓ — ' + p.name);
+}
+function addCustomToCart(){
+  const txt = (document.getElementById('customText').value || 'Dear self').trim() || 'Dear self';
+  const prod = (document.getElementById('customProduct').value || 'كاڤر لابتوب بني').trim() || 'كاڤر لابتوب بني';
+  cart.push({id:'custom', name:'تخصيص: "'+txt+'" — على '+prod, img:'assets/laptop-brown-1.jpg'});
+  renderCart();
+  var cc2 = document.getElementById('cartCount');
+  if(cc2){ cc2.classList.remove('bump'); void cc2.offsetWidth; cc2.classList.add('bump'); }
+  showToast('تمت إضافة التخصيص للسلة ✓');
+  openCart();
+}
+function removeFromCart(i){ cart.splice(i,1); renderCart(); }
+function renderCart(){
+  document.getElementById('cartCount').textContent = cart.length;
+  const box = document.getElementById('cartItems');
+  if(!cart.length){ box.innerHTML = '<p style="color:var(--muted)">السلة فاضية — اختاري منتج من المتجر.</p>'; return; }
+  box.innerHTML = cart.map((it,i)=>
+    '<div class="cart-item"><img src="'+it.img+'" alt=""><div><b>'+it.name+'</b><span>السعر عند الطلب</span></div><button type="button" onclick="removeFromCart('+i+')" aria-label="حذف">✕</button></div>'
+  ).join('');
+}
+function openCart(){
+  document.getElementById('cartOverlay').style.display = 'flex';
+  document.getElementById('cartDrawer').classList.add('open');
+  document.getElementById('cartDrawer').style.transform = 'none';
+  document.body.style.overflow = 'hidden';
+}
+function closeCart(){
+  document.getElementById('cartOverlay').style.display = 'none';
+  var d = document.getElementById('cartDrawer');
+  d.classList.remove('open');
+  d.style.transform = '';
+  document.body.style.overflow = '';
+}
+function checkoutWhatsApp(){
+  if(!cart.length){ showToast('السلة فاضية — اختاري منتج الأول'); return; }
+  const lines = cart.map((it,i)=>(i+1)+'. '+it.name).join('\n');
+  const msg = 'أهلاً ذات ZAT، عايزة أطلب:\n' + lines + '\n(السعر عند الطلب — أرجو تأكيد السعر والتوصيل)';
+  if(!WHATSAPP_NUMBER){
+    document.getElementById('whatsappNote').innerHTML = '<b style="color:var(--burgundy)">رقم الواتساب لسه بيتضاف من صاحب البراند.</b><br>طلبك محفوظ هنا في السلة — ودي نسخة منه تنسخيها:<br><span style="white-space:pre-line;display:block;background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:10px;margin-top:8px">'+msg.replace(/</g,'&lt;')+'</span>';
+    showToast('رقم الواتساب يُضاف لاحقًا — طلبك محفوظ في السلة');
+    return;
+  }
+  window.open('https://wa.me/'+WHATSAPP_NUMBER+'?text='+encodeURIComponent(msg), '_blank');
+}
+function toggleFaq(btn){
+  const item = btn.parentElement;
+  const wasOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq').forEach(f=>f.classList.remove('open'));
+  if(!wasOpen) item.classList.add('open');
+}
+/* Custom live preview */
+const customInput = document.getElementById('customText');
+const customProd = document.getElementById('customProduct');
+function updateCustom(){
+  document.getElementById('customPreview').textContent = (customInput.value || '').trim() || 'Dear self';
+  document.getElementById('customPreviewSub').textContent = 'على: ' + ((customProd.value || '').trim() || 'كاڤر لابتوب بني');
+}
+customInput.addEventListener('input', updateCustom);
+customProd.addEventListener('input', updateCustom);
+document.addEventListener('keydown', e=>{ if(e.key==='Escape'){ closeProduct(); closeCart(); } });
+renderCart();
+
+/* ===== لمسات تفاعلية ===== */
+document.documentElement.classList.add("js");
+// 1) Typewriter في الهيرو
+(function(){
+  var el = document.getElementById("typeLine"); if(!el) return;
+  var phrases = ["جلد فاخر يعيش معاك.", "صناعة يدوية بإتقان.", "تخصيص باسمك — Dear self."];
+  var pi = 0, ci = phrases[0].length, del = true;
+  function tick(){
+    var full = phrases[pi];
+    if(!del){
+      ci++;
+      if(ci >= full.length){ del = true; el.innerHTML = full + '<span class="cursor"></span>'; return setTimeout(tick, 1800); }
+    } else {
+      ci--;
+      if(ci <= 0){ del = false; pi = (pi + 1) % phrases.length; el.innerHTML = '<span class="cursor"></span>'; return setTimeout(tick, 400); }
+    }
+    el.innerHTML = full.slice(0, ci) + '<span class="cursor"></span>';
+    setTimeout(tick, del ? 30 : 65);
+  }
+  setTimeout(tick, 1800);
+})();
+// 2) ظهور تدريجي عند السكرول + المنتجات ورا بعض
+var io = ("IntersectionObserver" in window) ? new IntersectionObserver(function(es){
+  es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
+}, {threshold:.12}) : null;
+function observeReveals(){
+  document.querySelectorAll(".reveal:not(.in)").forEach(function(el){
+    if(io){ if(!el._obs){ el._obs = true; io.observe(el); } }
+    else { el.classList.add("in"); }
+  });
+}
+document.querySelectorAll("section:not(.hero), footer").forEach(function(el){ el.classList.add("reveal"); });
+document.querySelectorAll(".features .feature").forEach(function(el, i){ el.classList.add("reveal"); el.style.animationDelay = (i * 120) + "ms"; });
+document.querySelectorAll("#productGrid .card").forEach(function(c, i){
+  c.classList.add("reveal");
+  c.style.animationDelay = ((i % 3) * 90) + "ms";
+});
+observeReveals();
+// safety net: reveal anything already in view (in case the observer is slow)
+setTimeout(function(){
+  document.querySelectorAll(".reveal:not(.in)").forEach(function(el){
+    var r = el.getBoundingClientRect();
+    if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add("in"); }
+  });
+}, 1200);
+// 3) ظل للهيدر عند السكرول + زر الرجوع للأعلى
+var headerEl = document.querySelector("header");
+var toTop = document.getElementById("toTop");
+window.addEventListener("scroll", function(){
+  var y = window.scrollY || 0;
+  if(headerEl) headerEl.classList.toggle("scrolled", y > 10);
+  if(toTop) toTop.classList.toggle("show", y > 600);
+}, {passive:true});
+if(toTop) toTop.addEventListener("click", function(){ window.scrollTo({top:0, behavior:"smooth"}); });
+</script>
+<button id="toTop" aria-label="العودة للأعلى">↑</button>
+</body>
+</html>
